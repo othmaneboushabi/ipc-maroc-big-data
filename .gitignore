@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/processed/
+data/nb_stream_chk/
+data/streaming_checkpoint/
+~$*
+Enonce_Controle_Processus_Decisionnel_Big_Data.pdf
